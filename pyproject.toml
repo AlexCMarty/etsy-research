@@ -1,0 +1,30 @@
+[project]
+name = "etsy-research"
+version = "0.1.0"
+description = "Etsy market-research API client with an append-only SQLite cache for competitor/market analysis."
+authors = [
+    { name = "Alexander Marty", email = "alex@alexmarty.dev" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "pydantic>=2.13.4",
+    "typer>=0.26.7",
+]
+
+[project.scripts]
+etsy-research = "etsy_research.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "respx>=0.23.1",
+]

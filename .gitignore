@@ -1,0 +1,27 @@
+# Secrets — never commit the API key
+.env
+
+# Local data hoard (the durable store lives on your machine, not in git)
+data/
+media/
+*.sqlite
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS / editor cruft
+.directory
+
+# Excluded from public mirror
+PoD_Business_Plan.md
+CLAUDE.md
